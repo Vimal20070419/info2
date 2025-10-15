@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Catch the Button</title>
+</head>
+<body style="margin:0; padding:0; overflow:hidden; font-family:sans-serif; background:#eef; text-align:center;">
+
+  <h2 style="margin-top:20px;">Catch the Button!</h2>
+
+
+  <button id="btn" style="position:absolute; padding:10px 20px; font-size:16px; background:#28a745; color:white; border:none; border-radius:8px; cursor:pointer;">
+    Catch Me!
+  </button>
+
+  <script>
+    const btn = document.getElementById("btn");
+
+
+    function moveButton() {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    }
+
+    btn.addEventListener("mouseover", moveButton);
+
+    
+
+    moveButton(); // Initial move
+  </script>
+
+</body>
+</html>
